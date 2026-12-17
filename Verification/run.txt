@@ -1,0 +1,15 @@
+HEAD cecfb4354be7d4409cdc766ae1e2c8fd88fde5fe
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)
+LEAN_NUM_THREADS=2
+Start 2026-12-17T07:37:54Z
+2026-12-17T07:37:54Z  lake build
+2026-12-17T07:43:15Z  build exit 0
+2026-12-17T07:43:15Z  lake env lean VerifyAxioms.lean
+2026-12-17T07:43:18Z  axioms exit 0
+2026-12-17T07:43:18Z  lake env lean tests/Certificates.lean
+2026-12-17T07:43:23Z  certificates exit 0
+2026-12-17T07:43:23Z  lake env leanchecker -v PrimonParity
+2026-12-17T07:48:05Z  replay exit 0
+End 2026-12-17T07:48:05Z, clean status, no changes to HEAD.

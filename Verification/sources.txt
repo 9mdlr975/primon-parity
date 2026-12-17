@@ -1,0 +1,12 @@
+Library files: 89 lines: 15961
+Lean files including verification: 91 lines: 16122
+All library files reachable from root: 89
+Proof gaps and custom postulates 0
+Unchecked proof or execution shortcuts 0
+Overrides 0
+Private names or paths 0
+Forbidden declarations or fabricated kernel proofs 0
+rational brackets and exact inversion PASS
+gaussian brackets and exact inversion PASS
+All exact decimal endpoints match Lean.
+Local citations and theorem lines PASS.
